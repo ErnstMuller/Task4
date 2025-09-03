@@ -25,7 +25,7 @@ class Program
             Console.WriteLine("Внимание: подкоренное выражение отрицательное, возвращен 0");
             return 0;
         }
-
+        
         return Math.Sqrt(product);
     }
 }
